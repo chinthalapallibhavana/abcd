@@ -1,0 +1,8 @@
+python -m venv fer
+
+fer\Scripts\activate
+
+
+pip freeze > requirements.txt
+
+flask run
